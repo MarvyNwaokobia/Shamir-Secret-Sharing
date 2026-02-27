@@ -1,0 +1,15 @@
+[package]
+name = "shamir_sss"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "shamir_sss"
+path = "src/main.rs"
+
+[dependencies]
+num-bigint  = { version = "0.4", features = ["rand"] }
+num-traits  = "0.2"
+num-integer = "0.1"
+rand        = "0.8"
+hex         = "0.4"
